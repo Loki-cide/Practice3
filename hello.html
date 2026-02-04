@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Document
+        </title>
+    </head>
+    <body>
+        <form action="home.html" method="get">
+            <p>
+                <label for="username">Username:</label>
+                <input type="text" name="username" id="username" placeholder="Enter username here" required>
+            </p>
+
+            <p>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter password here" required>
+            </p>
+            <p>
+                <label for="email">Email:  </label>
+                <input type="email" name="email" id="email" placeholder="Enter email here" required>
+            </p>
+            
+            <p >
+                <label for="gender">Gender:</label><br>
+                <input type="radio" name="gender" id="gender_m" value="Male">Male <br>
+                <input type="radio" name="gender" id="gender_f" value="Female">Female
+            </p>
+
+            <p>
+                <label for="hobbies">Hobbies</label><br>
+                <input type="checkbox" name="checkbox" id="checkbox_1" value="Reading"> Reading<br>
+                <input type="checkbox" name="checkbox" id="checkbox_2" value="Singing"> Singing<br>
+                <input type="checkbox" name="checkbox" id="checkbox_3" value="Traveling">Traveling<br>
+                <input type="checkbox" name="checkbox" id="checkbox_4" value="Gaming">Gaming <br>
+            </p>
+
+            <p>
+                <label for="country">Country</label><br>
+                <select name="country" id="country">
+                    <option value="">Select Country</option>
+                    <option value="argentina">Argentina</option>
+                    <option value="kabul">Kabul</option>
+                    <option value="japan">Japan</option>
+                    <option value="italy">Italy</option>    
+                </select>
+            </p>
+            <p>
+                <label for="description">Write about yourself</label><br>
+                <textarea name="description" id="description" rows="5" cols="30"></textarea>
+            </p>
+            <p>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </p>  
+        </form>
+    </body>
+</html>
